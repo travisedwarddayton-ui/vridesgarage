@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @page { size: A4; margin: 12mm 12mm 10mm 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1a; font-size: 9.4pt; line-height: 1.32; margin: 0;
+  }
+  .head {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    border-bottom: 2.5px solid #0d2b45; padding-bottom: 5px; margin-bottom: 9px;
+  }
+  .head h1 { font-size: 16pt; margin: 0; color: #0d2b45; letter-spacing: -0.2px; }
+  .head .sub { font-size: 8pt; color: #5a6b7a; margin-top: 2px; }
+  .head .meta { text-align: right; font-size: 7.6pt; color: #5a6b7a; line-height: 1.4; }
+  .head .meta b { color: #0d2b45; }
+
+  .lead {
+    background: #0d2b45; color: #fff; border-radius: 5px;
+    padding: 8px 11px; margin-bottom: 10px;
+  }
+  .lead .tag { font-size: 7pt; letter-spacing: 1.2px; text-transform: uppercase; color: #ffcb6b; font-weight: 700; }
+  .lead .q { font-size: 11.5pt; font-weight: 700; margin-top: 2px; line-height: 1.25; }
+  .lead .why { font-size: 7.8pt; color: #b9cbdb; margin-top: 4px; }
+
+  .cols { display: flex; gap: 11px; }
+  .main { flex: 1.95; }
+  .side { flex: 1; }
+
+  .sec { margin-bottom: 8px; break-inside: avoid; }
+  .sec h2 {
+    font-size: 8.4pt; text-transform: uppercase; letter-spacing: 0.7px;
+    color: #0d2b45; margin: 0 0 3px 0; padding-bottom: 2px;
+    border-bottom: 1.2px solid #d4dde5;
+  }
+  .sec h2 .n {
+    display: inline-block; background: #0d2b45; color: #fff; font-size: 7pt;
+    width: 13px; height: 13px; line-height: 13px; text-align: center;
+    border-radius: 50%; margin-right: 5px; vertical-align: 1px;
+  }
+  ul { margin: 2px 0 0 0; padding-left: 14px; }
+  li { margin-bottom: 2.5px; }
+  .q2 { font-weight: 600; color: #16242f; }
+  .probe { color: #44525e; font-size: 8.7pt; }
+  .arrow { color: #2e7d5b; font-weight: 700; }
+
+  .side .box {
+    background: #f3f6f9; border: 1px solid #d9e2ea; border-radius: 5px;
+    padding: 7px 9px; margin-bottom: 8px; break-inside: avoid;
+  }
+  .side h3 {
+    font-size: 7.8pt; text-transform: uppercase; letter-spacing: 0.6px;
+    margin: 0 0 4px 0; color: #0d2b45;
+  }
+  .side ul { padding-left: 13px; }
+  .side li { font-size: 8.3pt; margin-bottom: 3px; color: #2c3a45; }
+  .side .num { font-weight: 700; color: #0d2b45; }
+  .flag h3 { color: #9a3412; }
+  .flag { background: #fdf4ee; border-color: #f0d3bf; }
+  .open h3 { color: #7a5c00; }
+  .open { background: #fcf8ec; border-color: #ece0b8; }
+  .open li::marker { color: #b89400; }
+
+  .foot {
+    margin-top: 7px; padding-top: 5px; border-top: 1px solid #d4dde5;
+    font-size: 7pt; color: #7a8893; display: flex; justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+
+<div class="head">
+  <div>
+    <h1>V Rides Garage — Discovery Call Sheet</h1>
+    <div class="sub">V-Rides Customs and Exotics LLC · Miami restomod dealer-builder · IG @vrides.garage (~23K)</div>
+  </div>
+  <div class="meta">
+    <b>Call: 18 Jun 2026</b><br>
+    Prep: RealTimeData.ai<br>
+    305-978-1561
+  </div>
+</div>
+
+<div class="lead">
+  <div class="tag">★ Open with this — quantifies the backlog &amp; reveals the gap</div>
+  <div class="q">"How many cars do you own right now that aren't started yet — and what decides which one you pull in next?"</div>
+  <div class="why">His own words: a "back house of cars we're going to get to." This answer = frozen capital + whether sequencing is gut-feel or data.</div>
+</div>
+
+<div class="cols">
+<div class="main">
+
+  <div class="sec">
+    <h2><span class="n">1</span>The worst-car war story (where the diagnosis lives)</h2>
+    <ul>
+      <li class="q2">"Walk me through the worst car you've ever had on the floor — what was it, what went wrong, how long did it sit?"</li>
+      <li class="probe"><span class="arrow">↳</span> When did you realize it had stalled — and how did you find out?</li>
+      <li class="probe"><span class="arrow">↳</span> How much had you sunk into it by then?</li>
+      <li class="probe"><span class="arrow">↳</span> What was it actually waiting on most of that time? (parts? paint? one person?)</li>
+      <li class="probe"><span class="arrow">↳</span> Did it cost you a buyer, or just time?</li>
+      <li class="probe"><span class="arrow">↳</span> How often does one go sideways like that — 1 in 5? 1 in 10?</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">2</span>Bottleneck &amp; throughput</h2>
+    <ul>
+      <li class="q2">Once a car comes in, how long until it's finished and sold? Where does it sit longest?</li>
+      <li class="q2">Is the <b>paint booth</b> the chokepoint? (Single shared resource every repaint passes through.)</li>
+      <li class="q2">How do you track where each car is right now — whiteboard, spreadsheet, in your head?</li>
+      <li class="q2">When a build stalls, how do you find out — and how late?</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">3</span>Scale &amp; money (confirm our estimates)</h2>
+    <ul>
+      <li class="q2">Cars sold per year? Average sale price? <span class="probe">(est. ~30–80/yr, ~$70K blend)</span></li>
+      <li class="q2">Headcount — full-time, trades, contract? <span class="probe">(saw 2–3; est. 5–15)</span></li>
+      <li class="q2">Square footage / number of bays?</li>
+      <li class="q2">Beyond car margin — do you earn on financing, service/parts, or sourcing fees?</li>
+      <li class="q2">Roughly what share of your capital is tied up in unstarted inventory?</li>
+    </ul>
+  </div>
+
+  <div class="sec">
+    <h2><span class="n">4</span>Qualify (BANT)</h2>
+    <ul>
+      <li class="q2">What made you take this call — what's the one fix that would matter most this year?</li>
+      <li class="q2">Tried any tools/software before? What happened?</li>
+      <li class="q2">Who else weighs in on a decision like this?</li>
+      <li class="q2">Priority: throughput, or the content/marketing engine?</li>
+    </ul>
+  </div>
+
+</div>
+<div class="side">
+
+  <div class="box">
+    <h3>Open with — prove homework</h3>
+    <ul>
+      <li>"I watched your walkthrough — you've outgrown the floor. Cars stacked <span class="num">two-high</span>, and a back house you can't get to."</li>
+      <li>Reference the <span class="num">paint booth</span>, the LS / supercharged swaps, the God-Family-Gasoline brand wall.</li>
+      <li>Earns the right to ask everything else.</li>
+    </ul>
+  </div>
+
+  <div class="box">
+    <h3>What we already know — don't ask</h3>
+    <ul>
+      <li><span class="num">15–25+</span> vehicles on site, every state finished→torn-down</li>
+      <li>Full in-house: mechanical, body &amp; paint, parts (O'Reilly)</li>
+      <li>D2C only — no BaT / Cars &amp; Bids / Hemmings / auctions</li>
+      <li>No production-control system visible in any frame</li>
+      <li>"Two car fanatics" run it</li>
+    </ul>
+  </div>
+
+  <div class="box flag">
+    <h3>⚠ Listen for — trust gap</h3>
+    <ul>
+      <li>~23K IG followers but <b>no third-party trust signal</b> — no BBB, no auction track record, no public reviews.</li>
+      <li>For financed, ship-anywhere buyers that's real friction. Do they feel it?</li>
+    </ul>
+  </div>
+
+  <div class="box open">
+    <h3>Self-serve before call</h3>
+    <ul>
+      <li>Sunbiz (~2 min): doc #, formation date, agent, address, owner names. Don't burn call time on it.</li>
+    </ul>
+  </div>
+
+</div>
+</div>
+
+<div class="foot">
+  <span>RealTimeData.ai · travisedwarddayton@gmail.com</span>
+  <span>Grounded in BI dossier + firsthand site footage, 17 Jun 2026 · estimates labeled, not facts</span>
+</div>
+
+</body>
+</html>

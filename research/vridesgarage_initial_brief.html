@@ -1,0 +1,230 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+@page { size: A4; margin: 16mm 15mm 18mm 15mm;
+  @bottom-center { content: "V RIDES GARAGE  ·  Initial Brief & Current-State Triage  ·  Confidential"; font-size: 8pt; color: #9a9a9a;
+    font-family: 'Helvetica Neue', Arial, sans-serif; } }
+body { font-family: 'Helvetica Neue', Arial, sans-serif; font-size: 10pt; line-height: 1.5; color: #20242b; }
+.brandband { background: #141414; padding: 16px 20px 14px; border-bottom: 4px solid #F1DE1B; margin-bottom: 16px; }
+.wm-main { font-size: 30pt; font-weight: 800; letter-spacing: 1px; color: #ffffff; line-height: 1; }
+.wm-main .vy { color: #F1DE1B; }
+.wm-sub { font-size: 10.5pt; letter-spacing: 9px; color: #c7c7c7; font-weight: 600; margin-top: 3px; }
+h1 { font-size: 20pt; color: #141414; border-bottom: 3px solid #F1DE1B; padding-bottom: 7px; margin: 4px 0 4px; }
+h2 { font-size: 14pt; color: #141414; margin-top: 20px; border-left: 5px solid #F1DE1B; padding-left: 10px; }
+h3 { font-size: 11pt; color: #141414; margin-top: 15px; }
+a { color: #141414; text-decoration: none; }
+strong { color: #141414; }
+table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 8.6pt; }
+th { background: #141414; color: #fff; text-align: left; padding: 6px 7px; font-weight: 600; }
+td { border-bottom: 1px solid #e2e2df; padding: 5px 7px; vertical-align: top; }
+tr:nth-child(even) td { background: #faf9f5; }
+blockquote { background: #fdf8da; border-left: 4px solid #F1DE1B; margin: 12px 0; padding: 8px 14px;
+  font-size: 9.2pt; color: #38342a; border-radius: 0 4px 4px 0; }
+code { background: #efefe9; padding: 1px 4px; border-radius: 3px; font-size: 8.6pt; }
+hr { border: none; border-top: 1px solid #e2e2df; margin: 18px 0; }
+ul, ol { margin: 6px 0; } li { margin: 3px 0; }
+figure { margin: 12px 0; break-inside: avoid; }
+figure img { width: 100%; border: 1px solid #cfcfcf; border-radius: 4px; display: block; }
+figcaption { font-size: 8.6pt; color: #38342a; padding-top: 5px; line-height: 1.45; }
+</style></head><body><div class="brandband"><div class="wm-main"><span class="vy">V</span>RIDES</div><div class="wm-sub">GARAGE</div></div><h1>V Rides Garage — Initial Brief &amp; Current-State Triage</h1>
+<p><strong>Subject:</strong> V-Rides Customs and Exotics LLC ("V Rides Garage"), Miami FL — classic-car / restomod dealer-builder
+<strong>Purpose:</strong> Triage the current state ahead of the discovery call — enumerate the problems, their business
+impact, and the evidence that qualifies each.
+<strong>Prepared:</strong> 17 June 2026 · RealTimeData.ai</p>
+<p><strong>Evidence base (every issue below is qualified against these, not assumed):</strong>
+1. <strong>Client discovery responses</strong> (text-message Q&amp;A, 17 Jun 2026) — the owner's own words.
+2. <strong>Site-walkthrough video</strong> (2 clips, 17 Jun 2026) — transcript + extracted frames.
+3. <strong>Open-source research</strong> (see companion BI Dossier, Rev. 2) for business/market context.</p>
+<p>Items grounded directly in the above are marked <strong>[evidenced]</strong>; reasonable inferences awaiting
+confirmation are marked <strong>[to confirm]</strong> — none are presented as fact.</p>
+<hr />
+<h2>1. Current-state snapshot</h2>
+<p>V Rides has <strong>strong, proven demand</strong> and a <strong>real production facility</strong>, but is <strong>constrained in the
+middle</strong> — converting bought cars into finished, sold cars. Sourcing works and selling works; the
+binding constraint is <strong>build/refurbishment throughput.</strong> Compounding it, operations appear to run on
+<strong>manual/tribal tracking with incomplete per-car data</strong>, so the constraint is neither <em>measured</em> nor
+<em>managed</em>, and the data needed to optimise buying, building, and pricing is not being captured.</p>
+<blockquote>
+<p><strong>Owner, on the floor (transcript):</strong> <em>"This kind of becomes our main work area where we're really
+pushing the cars out … a lot of that back house stuff is kind of storage of cars that we're going to
+get to."</em> — i.e., a backlog of bought-but-unstarted cars, in their own words.</p>
+</blockquote>
+<p><strong>Net:</strong> this is an <strong>execution problem, not a market problem</strong> — which is the most fixable, highest-ROI
+class of problem a business can have.</p>
+<hr />
+<h2>2. Triage summary</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Problem</th>
+<th>Severity</th>
+<th>Qualified by</th>
+<th>Business impact (headline)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P1</td>
+<td>Build/refurbishment <strong>throughput bottleneck</strong></td>
+<td><strong>Critical</strong></td>
+<td>Q4 + transcript + Figs 3–4</td>
+<td>Caps cars sold/yr → <strong>direct revenue ceiling</strong></td>
+</tr>
+<tr>
+<td>P2</td>
+<td><strong>Capital frozen</strong> in backlog / idle inventory</td>
+<td><strong>High</strong></td>
+<td>Transcript + Figs 2,4</td>
+<td>~$1M–$2.5M (est.) in non-earning assets; cash drag</td>
+</tr>
+<tr>
+<td>P3</td>
+<td><strong>No production-control / status visibility</strong> (manual)</td>
+<td><strong>High</strong></td>
+<td>Footage + Q2 + [to confirm]</td>
+<td>Delays invisible until too late; coordination/search tax</td>
+</tr>
+<tr>
+<td>P4</td>
+<td><strong>Incomplete per-car cost/economics data</strong></td>
+<td><strong>High</strong></td>
+<td>Q2</td>
+<td>Can't compute true profit/car; decisions made blind</td>
+</tr>
+<tr>
+<td>P5</td>
+<td><strong>No pricing / trend intelligence</strong></td>
+<td><strong>High</strong></td>
+<td>Q5</td>
+<td>Margin left on table; success metric unmeasurable today</td>
+</tr>
+<tr>
+<td>P6</td>
+<td><strong>Website is a brochure</strong>, not lead-capture/ops asset</td>
+<td>Medium</td>
+<td>Q1</td>
+<td>Under-monetised funnel; manual leads; missed referrals</td>
+</tr>
+<tr>
+<td>P7</td>
+<td><strong>Marketing is ad hoc / early-stage</strong></td>
+<td>Medium</td>
+<td>Q6</td>
+<td>Growth tied to founder effort; reach left unexploited</td>
+</tr>
+<tr>
+<td>P8</td>
+<td><strong>Physical space / capacity</strong> constraint</td>
+<td>Medium (compounding)</td>
+<td>Figs 2,4</td>
+<td>Hard limit on concurrent builds; compounds P1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Problem register (detail)</h2>
+<h3>P1 — Build/refurbishment throughput bottleneck · <strong>Critical</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> The shop cannot finish cars fast enough to match its ability to buy and sell them.
+<strong>Qualified by:</strong>
+- <em>Q4 (what doesn't work):</em> "<strong>Getting cars done fast</strong> … turnaround time is limiting how many cars can
+  move through the pipeline, which <strong>directly caps revenue.</strong>"
+- <em>Q3 (what works):</em> "<strong>Selling is easy</strong>" — so throughput, not demand, is the limiting factor.
+- <em>Transcript:</em> "back house … storage of cars that we're going to <strong>get to</strong>."
+- <em>Photographic evidence:</em> see Figs 3–4 below — multiple cars simultaneously torn down, dense WIP.</p>
+<p><strong>Business impact.</strong> In a business where the sale is effectively guaranteed, <strong>every car-week of delay
+is deferred (or lost) revenue.</strong> Throughput is the literal ceiling on annual sales; raising it is the
+single highest-leverage move available.
+<strong>Likely specific constraint (from full-footage review):</strong> a <strong>single shared paint booth</strong> that every
+repaint must pass through, plus shared lifts and limited floor space — classic single-resource
+bottlenecks where cars queue and stall. Worth confirming as the first thing to instrument.</p>
+<figure>
+<img src="file:///mnt/projects/dev/vridesgarage/discovery/frames1/f_013.jpg"/>
+<figcaption><strong>Fig. 3 — Multiple cars mid-build at once.</strong> Several vehicles in
+simultaneous teardown/assembly (engine bays open), heavy parts shelving — high work-in-progress
+competing for the same labour, bays, and parts. Evidence for P1, P3, P4.</figcaption>
+</figure>
+
+<figure>
+<img src="file:///mnt/projects/dev/vridesgarage/discovery/frames1/f_020.jpg"/>
+<figcaption><strong>Fig. 4 — WIP density &amp; vertical stacking.</strong> Cars packed across the floor
+and stacked on lifts; a curtained paint/body zone at left. The physical signature of a
+throughput- and space-constrained pipeline. Evidence for P1, P2, P8.</figcaption>
+</figure>
+
+<h3>P2 — Capital frozen in backlog / idle inventory · <strong>High</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> A "back house" of bought-but-unstarted cars sits as non-earning inventory.
+<strong>Qualified by:</strong> transcript ("cars we're going to get to"); footage shows covered/stored and
+stacked vehicles (Figs 2, 4); BI Dossier estimates <strong>15–25+ vehicles on site (~$1M–$2.5M float, est.).</strong>
+<strong>Business impact.</strong> Cash locked in assets that aren't selling → holding/financing cost, opportunity
+cost, and reduced ability to fund faster builds or new acquisitions. The backlog is both a <em>symptom</em> of
+P1 and a <em>drag</em> that worsens it.</p>
+<figure>
+<img src="file:///mnt/projects/dev/vridesgarage/discovery/frames1/f_001.jpg"/>
+<figcaption><strong>Fig. 2 — Mixed finished / in-build / stored inventory.</strong> A covered car in
+the foreground, a convertible with its front end apart, and a vehicle racked at right — capital sitting
+in vehicles at every stage. Evidence for P2.</figcaption>
+</figure>
+
+<h3>P3 — No production-control / status visibility · <strong>High</strong> · [evidenced + to confirm]</h3>
+<p><strong>Issue.</strong> No system is visible for tracking where each car is, what it's waiting on, or which jobs are
+behind. Status appears to live on paper / in people's heads. <em>(Manual basis is [to confirm] — office not
+filmed — but across </em><em>all 30 extracted frames</em><em>, no job board, status screen, or workstation appears
+anywhere on the floor.)</em>
+<strong>Qualified by:</strong> absence of any tracking system across all frames; <em>Q2</em> implies the existing inventory
+system lacks operational fields.
+<strong>Business impact.</strong> You can't manage what you can't see: delays surface too late, no one can answer
+"which car is behind and why," and staff spend time <strong>chasing and searching</strong> for status rather than
+building. <em>(Knowledge-worker studies put information-search at ~20–30% of working time — directional,
+to be validated for this shop, not asserted.)</em></p>
+<h3>P4 — Incomplete per-car cost/economics data · <strong>High</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> The inventory record doesn't capture the fields needed to know what each car actually costs
+or earns.
+<strong>Qualified by:</strong> <em>Q2:</em> the system "needs … <strong>make, model, year, purchase price, work done, time in
+shop, and final sale price.</strong>"
+<strong>Business impact.</strong> Without purchase price + work cost + time + sale price per car, <strong>true profit per
+car is unknown</strong>, so sourcing and pricing are guesses. This is the foundational data gap beneath P5.</p>
+<h3>P5 — No pricing / trend intelligence · <strong>High</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> No way to learn why comparable cars sell for more or less, or which cars/price-points perform.
+<strong>Qualified by:</strong> <em>Q5 (measure of success):</em> "<strong>Seeing trends — why the same cars sell for more or
+less</strong>" (condition, mileage, timing, listing copy, seasonality — none logged today).
+<strong>Business impact.</strong> Margin is left on the table on <strong>both buy and sell sides</strong>, and the owner's <em>own
+definition of success</em> is currently unmeasurable. A feedback loop here is a direct pricing/sourcing edge.</p>
+<h3>P6 — Website is a brochure, not a lead-capture / operational asset · <strong>Medium</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> The site exists but functions as a static brochure rather than a working funnel.
+<strong>Qualified by:</strong> <em>Q1:</em> it "should be functioning as a <strong>lead capture tool, not just a brochure</strong> —
+inventory listings, contact forms … referrals or … track their car's status."
+<strong>Business impact.</strong> Top-of-funnel is under-monetised; leads are handled manually; referrals and
+customer self-serve (e.g., build-status) are missed. <em>(Note: site is currently Cloudflare-gated to
+outside tools — see Dossier.)</em></p>
+<h3>P7 — Marketing is ad hoc / early-stage · <strong>Medium</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> Marketing relies on founder effort and untested ideas, not a repeatable engine.
+<strong>Qualified by:</strong> <em>Q6:</em> "<strong>Still early</strong>" — ideas on the table (giveaway car, TikTok/Reels build
+transformations, a partner/referral-tracking agent) are not yet systems.
+<strong>Business impact.</strong> Growth is capped by founder time; the highest-organic-reach lever for this niche
+(transformation content) and a referral flywheel are recognised but unexploited.</p>
+<h3>P8 — Physical space / capacity constraint · <strong>Medium (compounding)</strong> · [evidenced]</h3>
+<p><strong>Issue.</strong> The facility is at or near physical capacity.
+<strong>Qualified by:</strong> footage — cars stacked vertically on lifts, bays packed bumper-to-bumper (Figs 2, 4).
+<strong>Business impact.</strong> A hard ceiling on how many cars can be in build at once, which <strong>compounds P1</strong> and
+limits the upside of any throughput gains until space or flow is addressed.</p>
+<hr />
+<h2>4. Strengths to protect (don't "fix" what works)</h2>
+<ul>
+<li><strong>Demand / sales</strong> — "selling is easy"; product-market fit is established (<em>Q3</em>). The constraint is
+  downstream of demand, so improvements convert directly to revenue.</li>
+<li><strong>Brand &amp; audience</strong> — ~23K Instagram following and a facility purpose-built as a content set.</li>
+<li><strong>Full in-house capability</strong> — mechanical + body/paint + parts under one roof (footage).</li>
+</ul>
+<hr />
+<h2>5. What this brief establishes</h2>
+<p>The current state is a <strong>classic execution-constraint pattern</strong>: demand solved, money made on buying and
+selling, but the <strong>middle (build throughput) is the bottleneck — and it is invisible because the data and
+controls to manage it don't exist.</strong> P3–P5 (no visibility, no per-car economics, no trend intelligence)
+are why P1–P2 (throughput, frozen capital) persist and can't be quantified internally.</p>
+<p><strong>Recommended next step (discovery call):</strong> confirm the [to-confirm] items and <strong>quantify</strong> the
+constraint — in particular the root cause of P1: is a stalled car usually waiting on <strong>a free bay, free
+hands, a part, or money?</strong> Those four lead to different fixes. Baseline the core metrics (avg days-in-shop,
+cars/yr, backlog count, avg buy/sell) so improvement can be measured against a real starting point.</p>
+<hr />
+<p><em>Prepared by RealTimeData.ai · travisedwarddayton@gmail.com · 17 June 2026. An initial current-state
+triage based on client discovery responses, site footage, and open-source research; estimates are
+labelled and to be confirmed with the company.</em></p></body></html>
